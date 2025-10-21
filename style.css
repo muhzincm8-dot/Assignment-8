@@ -1,0 +1,47 @@
+body {
+    
+    font-family: "Josefin Sans", sans-serif;
+    font-size: 23px;
+     background: linear-gradient(to right, #6455b7, rgb(46, 22, 96));
+}
+
+.container {
+    max-width: 500px;
+     background: linear-gradient(to left, #3a2b9e, rgb(54, 30, 102));
+}
+
+input[type="text"],
+input[type="text"]:focus {
+    color: #fff;
+    border: none;
+    background: rgba(0, 0, 0, 0.2);
+    max-width: 400px;
+}
+
+.todos li {
+    background: #362d68;
+    color: #fff;
+
+}
+
+.delete {
+    cursor: pointer;
+}
+
+.filtered {
+    display: none !important;
+}
+
+.btn:hover {
+    background: #423a6f;
+    color: #ffffff;
+    border-top-width: 1px;
+    border-bottom-width: 1px;
+    border-radius: 13px 13px;
+    transition: 0.8s;
+}
+
+#lii {
+
+    border-radius: 15px;
+}
